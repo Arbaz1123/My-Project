@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>FoodieHub — Crave. Click. Enjoy.</title>
+  <meta name="description" content="FoodieHub: Restaurant and Food Delivery Website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap 4 -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.6.2/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand font-weight-bold" href="index.html">FoodieHub</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExample09" aria-controls="navbarsExample09" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarsExample09">
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item active"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#offers">Special Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-outline-warning my-2 my-sm-0" href="cart.html">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="ml-1">Cart</span>
+          <span class="badge badge-pill badge-warning ml-1" id="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Slider -->
+  <header id="hero" class="position-relative">
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-ride="carousel" data-interval="5000">
+      <ol class="carousel-indicators">
+        <li data-target="#heroCarousel" data-slide-to="0" class="active"></li>
+        <li data-target="#heroCarousel" data-slide-to="1"></li>
+        <li data-target="#heroCarousel" data-slide-to="2"></li>
+      </ol>
+      <div class="carousel-inner">
+        <!-- Slide 1: Video Background -->
+        <div class="carousel-item active vh-100">
+          <div class="video-wrapper">
+            <video class="bg-video" autoplay muted loop playsinline>
+              <source src="https://cdn.coverr.co/videos/coverr-pouring-a-smoothie-0121/1080p.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="overlay"></div>
+          <div class="container h-100 d-flex align-items-center">
+            <div class="text-white hero-copy animate__animated animate__fadeInUp">
+              <h1 class="display-4 font-weight-bold">Crave. Click. Enjoy.</h1>
+              <p class="lead">Delicious meals delivered fast from your favorite local spots.</p>
+              <div class="mt-4">
+                <a href="menu.html" class="btn btn-warning btn-lg mr-2 btn-animated">View Menu</a>
+                <a href="#offers" class="btn btn-outline-light btn-lg btn-animated">Today's Offers</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 2: Image Background -->
+        <div class="carousel-item vh-100">
+          <div class="image-bg" style="background-image:url('https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=2070&auto=format&fit=crop');"></div>
+          <div class="overlay"></div>
+          <div class="container h-100 d-flex align-items-center">
+            <div class="text-white hero-copy animate__animated animate__fadeInUp">
+              <h2 class="display-4 font-weight-bold">Sizzling Burgers</h2>
+              <p class="lead">Handcrafted patties with fresh ingredients and secret sauces.</p>
+              <a href="menu.html#burgers" class="btn btn-warning btn-lg btn-animated">Order Burgers</a>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 3: Image Background -->
+        <div class="carousel-item vh-100">
+          <div class="image-bg" style="background-image:url('https://images.unsplash.com/photo-1542281286-9e0a16bb7366?q=80&w=2070&auto=format&fit=crop');"></div>
+          <div class="overlay"></div>
+          <div class="container h-100 d-flex align-items-center">
+            <div class="text-white hero-copy animate__animated animate__fadeInUp">
+              <h2 class="display-4 font-weight-bold">Cheesy Pizzas</h2>
+              <p class="lead">Stone-baked goodness topped with the finest cheeses.</p>
+              <a href="menu.html#pizzas" class="btn btn-warning btn-lg btn-animated">Order Pizza</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="carousel-control-prev" href="#heroCarousel" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Previous</span>
+      </a>
+      <a class="carousel-control-next" href="#heroCarousel" role="button" data-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Next</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Offers -->
+  <section id="offers" class="py-5 bg-light">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end mb-4">
+        <h2 class="mb-0 section-title reveal">Special Offers</h2>
+        <a href="menu.html" class="btn btn-outline-dark btn-sm reveal">See All</a>
+      </div>
+
+      <div id="offersCarousel" class="carousel slide" data-ride="carousel" data-interval="7000">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="row">
+              <div class="col-md-4 mb-4">
+                <div class="card h-100 offer-card reveal">
+                  <img class="card-img-top" src="https://images.unsplash.com/photo-1516683037151-9bdc39e0f2c1?q=80&w=1974&auto=format&fit=crop" alt="Burger Combo">
+                  <div class="card-body">
+                    <h5 class="card-title">Burger Combo</h5>
+                    <p class="card-text text-muted">Burger + Fries + Drink</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <span class="h5 mb-0 text-success">$9.99</span>
+                      <button class="btn btn-sm btn-warning add-to-cart" data-id="offer-burger-combo" data-name="Burger Combo" data-price="9.99" data-img="https://images.unsplash.com/photo-1516683037151-9bdc39e0f2c1?q=80&w=1974&auto=format&fit=crop">Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100 offer-card reveal">
+                  <img class="card-img-top" src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1965&auto=format&fit=crop" alt="Family Pizza">
+                  <div class="card-body">
+                    <h5 class="card-title">Family Pizza</h5>
+                    <p class="card-text text-muted">2 Large Pizzas + 4 Drinks</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <span class="h5 mb-0 text-success">$19.99</span>
+                      <button class="btn btn-sm btn-warning add-to-cart" data-id="offer-family-pizza" data-name="Family Pizza Deal" data-price="19.99" data-img="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1965&auto=format&fit=crop">Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100 offer-card reveal">
+                  <img class="card-img-top" src="https://images.unsplash.com/photo-1546069901-eacef0df6022?q=80&w=2070&auto=format&fit=crop" alt="Healthy Bowl">
+                  <div class="card-body">
+                    <h5 class="card-title">Healthy Bowl</h5>
+                    <p class="card-text text-muted">Fresh veggies + Protein</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <span class="h5 mb-0 text-success">$7.49</span>
+                      <button class="btn btn-sm btn-warning add-to-cart" data-id="offer-healthy-bowl" data-name="Healthy Bowl" data-price="7.49" data-img="https://images.unsplash.com/photo-1546069901-eacef0df6022?q=80&w=2070&auto=format&fit=crop">Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row">
+              <div class="col-md-4 mb-4">
+                <div class="card h-100 offer-card reveal">
+                  <img class="card-img-top" src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1974&auto=format&fit=crop" alt="Pasta Lover">
+                  <div class="card-body">
+                    <h5 class="card-title">Pasta Lover</h5>
+                    <p class="card-text text-muted">Any Pasta + Garlic Bread</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <span class="h5 mb-0 text-success">$8.49</span>
+                      <button class="btn btn-sm btn-warning add-to-cart" data-id="offer-pasta-lover" data-name="Pasta Lover" data-price="8.49" data-img="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1974&auto=format&fit=crop">Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100 offer-card reveal">
+                  <img class="card-img-top" src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=1970&auto=format&fit=crop" alt="Breakfast Pack">
+                  <div class="card-body">
+                    <h5 class="card-title">Breakfast Pack</h5>
+                    <p class="card-text text-muted">Omelette + Toast + Coffee</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <span class="h5 mb-0 text-success">$5.99</span>
+                      <button class="btn btn-sm btn-warning add-to-cart" data-id="offer-breakfast" data-name="Breakfast Pack" data-price="5.99" data-img="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=1970&auto=format&fit=crop">Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100 offer-card reveal">
+                  <img class="card-img-top" src="https://images.unsplash.com/photo-1514511547117-f9cddf5d6d6d?q=80&w=2070&auto=format&fit=crop" alt="Dessert Duo">
+                  <div class="card-body">
+                    <h5 class="card-title">Dessert Duo</h5>
+                    <p class="card-text text-muted">Any 2 Desserts</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <span class="h5 mb-0 text-success">$6.99</span>
+                      <button class="btn btn-sm btn-warning add-to-cart" data-id="offer-dessert-duo" data-name="Dessert Duo" data-price="6.99" data-img="https://images.unsplash.com/photo-1514511547117-f9cddf5d6d6d?q=80&w=2070&auto=format&fit=crop">Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a class="carousel-control-prev" href="#offersCarousel" role="button" data-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="sr-only">Previous</span>
+        </a>
+        <a class="carousel-control-next" href="#offersCarousel" role="button" data-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="sr-only">Next</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-5">
+    <div class="container">
+      <h2 class="section-title mb-4 reveal">What Our Customers Say</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 testimonial-card reveal">
+            <div class="card-body">
+              <div class="mb-2 text-warning">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+              </div>
+              <p class="card-text">“Delivery was super fast and the burger was amazing!”</p>
+              <h6 class="mb-0">Ayesha K.</h6>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 testimonial-card reveal">
+            <div class="card-body">
+              <div class="mb-2 text-warning">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i>
+              </div>
+              <p class="card-text">“Pizza quality is top-notch. Highly recommended.”</p>
+              <h6 class="mb-0">Rahul S.</h6>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 testimonial-card reveal">
+            <div class="card-body">
+              <div class="mb-2 text-warning">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="card-text">“Great variety and the healthy bowls are delicious.”</p>
+              <h6 class="mb-0">Sara M.</h6>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0">&copy; <span id="year"></span> FoodieHub. All rights reserved.</p>
+      <div class="social">
+        <a href="#" class="text-white-50 mx-2"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-white-50 mx-2"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="text-white-50 mx-2"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.6.2/js/bootstrap.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

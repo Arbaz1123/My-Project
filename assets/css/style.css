@@ -1,0 +1,111 @@
+/* FoodieHub Theme */
+:root {
+  --primary: #ffb300;
+  --dark: #1b1b1b;
+  --light: #f8f9fa;
+}
+
+html, body {
+  font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji';
+  scroll-behavior: smooth;
+}
+
+.navbar-dark .navbar-brand {
+  letter-spacing: 0.5px;
+}
+
+.navbar.sticky-top {
+  backdrop-filter: saturate(120%) blur(6px);
+}
+
+.btn-animated {
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.btn-animated:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.18);
+}
+
+/* Hero */
+#hero {
+  position: relative;
+}
+.vh-100 { height: 100vh; }
+.video-wrapper, .image-bg {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+}
+.bg-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.image-bg {
+  background-position: center;
+  background-size: cover;
+}
+.overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.45), rgba(0,0,0,0.55));
+}
+.hero-copy { max-width: 620px; }
+
+/* Sections */
+.section-title {
+  font-weight: 700;
+}
+
+/* Cards */
+.offer-card, .testimonial-card, .menu-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+.offer-card:hover, .testimonial-card:hover, .menu-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+}
+.card-img-top { height: 200px; object-fit: cover; }
+
+/* Testimonials */
+.testimonial-card .fa-star, .testimonial-card .fa-star-half-alt { margin-right: 2px; }
+
+/* Footer */
+footer .social a:hover { color: var(--primary) !important; }
+
+/* Reveal on Scroll */
+.reveal { opacity: 0; transform: translateY(24px); transition: all 600ms ease; }
+.reveal.in-view { opacity: 1; transform: none; }
+
+/* Navbar cart badge */
+#cart-count {
+  min-width: 22px;
+}
+
+/* Menu grid */
+.menu-category-title {
+  font-weight: 700;
+  border-left: 4px solid var(--primary);
+  padding-left: 10px;
+}
+
+/* Carousel controls visibility on hover */
+#offersCarousel .carousel-control-prev, #offersCarousel .carousel-control-next,
+#heroCarousel .carousel-control-prev, #heroCarousel .carousel-control-next {
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.4));
+}
+
+/* Table styles for cart */
+.table img.item-thumb {
+  width: 56px; height: 56px; object-fit: cover; border-radius: 8px;
+}
+
+/* Contact form */
+.form-control:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 0.2rem rgba(255, 179, 0, 0.25);
+}
+

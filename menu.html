@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Menu — FoodieHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.6.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand font-weight-bold" href="index.html">FoodieHub</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExample09" aria-controls="navbarsExample09" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarsExample09">
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item active"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#offers">Special Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-outline-warning my-2 my-sm-0" href="cart.html">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="ml-1">Cart</span>
+          <span class="badge badge-pill badge-warning ml-1" id="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between mb-3">
+        <h1 class="mb-0">Our Menu</h1>
+        <a href="cart.html" class="btn btn-warning">Go to Cart</a>
+      </div>
+
+      <h3 id="burgers" class="menu-category-title mt-4 mb-3">Burgers</h3>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card menu-card h-100 reveal">
+            <img class="card-img-top" src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=2070&auto=format&fit=crop" alt="Classic Burger">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Classic Burger</h5>
+              <p class="card-text text-muted">Beef patty, lettuce, tomato, cheese, special sauce</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="h5 mb-0 text-success">$6.99</span>
+                <button class="btn btn-sm btn-warning add-to-cart" data-id="burger-classic" data-name="Classic Burger" data-price="6.99" data-img="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=2070&auto=format&fit=crop">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card menu-card h-100 reveal">
+            <img class="card-img-top" src="https://images.unsplash.com/photo-1516683037151-9bdc39e0f2c1?q=80&w=1974&auto=format&fit=crop" alt="Double Cheese Burger">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Double Cheese Burger</h5>
+              <p class="card-text text-muted">Two patties, cheddar, onions, pickles</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="h5 mb-0 text-success">$8.49</span>
+                <button class="btn btn-sm btn-warning add-to-cart" data-id="burger-double-cheese" data-name="Double Cheese Burger" data-price="8.49" data-img="https://images.unsplash.com/photo-1516683037151-9bdc39e0f2c1?q=80&w=1974&auto=format&fit=crop">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card menu-card h-100 reveal">
+            <img class="card-img-top" src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?q=80&w=1974&auto=format&fit=crop" alt="Veggie Delight">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Veggie Delight</h5>
+              <p class="card-text text-muted">Grilled veggie patty, avocado, sprouts</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="h5 mb-0 text-success">$6.49</span>
+                <button class="btn btn-sm btn-warning add-to-cart" data-id="burger-veggie" data-name="Veggie Delight" data-price="6.49" data-img="https://images.unsplash.com/photo-1553979459-d2229ba7433b?q=80&w=1974&auto=format&fit=crop">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 id="pizzas" class="menu-category-title mt-4 mb-3">Pizzas</h3>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card menu-card h-100 reveal">
+            <img class="card-img-top" src="https://images.unsplash.com/photo-1548365328-9f547fb0953d?q=80&w=1974&auto=format&fit=crop" alt="Margherita">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Margherita</h5>
+              <p class="card-text text-muted">Tomato, mozzarella, basil</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="h5 mb-0 text-success">$7.99</span>
+                <button class="btn btn-sm btn-warning add-to-cart" data-id="pizza-margherita" data-name="Margherita Pizza" data-price="7.99" data-img="https://images.unsplash.com/photo-1548365328-9f547fb0953d?q=80&w=1974&auto=format&fit=crop">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card menu-card h-100 reveal">
+            <img class="card-img-top" src="https://images.unsplash.com/photo-1542281286-9e0a16bb7366?q=80&w=2070&auto=format&fit=crop" alt="Pepperoni">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Pepperoni</h5>
+              <p class="card-text text-muted">Loaded pepperoni, extra cheese</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="h5 mb-0 text-success">$8.99</span>
+                <button class="btn btn-sm btn-warning add-to-cart" data-id="pizza-pepperoni" data-name="Pepperoni Pizza" data-price="8.99" data-img="https://images.unsplash.com/photo-1542281286-9e0a16bb7366?q=80&w=2070&auto=format&fit=crop">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card menu-card h-100 reveal">
+            <img class="card-img-top" src="https://images.unsplash.com/photo-1600628421055-4f3b4e1ac8b8?q=80&w=1974&auto=format&fit=crop" alt="BBQ Chicken">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">BBQ Chicken</h5>
+              <p class="card-text text-muted">BBQ sauce, grilled chicken, onions</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="h5 mb-0 text-success">$9.49</span>
+                <button class="btn btn-sm btn-warning add-to-cart" data-id="pizza-bbq" data-name="BBQ Chicken Pizza" data-price="9.49" data-img="https://images.unsplash.com/photo-1600628421055-4f3b4e1ac8b8?q=80&w=1974&auto=format&fit=crop">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="menu-category-title mt-4 mb-3">Bowls & Salads</h3>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card menu-card h-100 reveal">
+            <img class="card-img-top" src="https://images.unsplash.com/photo-1546069901-eacef0df6022?q=80&w=2070&auto=format&fit=crop" alt="Protein Bowl">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Protein Bowl</h5>
+              <p class="card-text text-muted">Quinoa, chicken, veggies, tahini</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="h5 mb-0 text-success">$7.49</span>
+                <button class="btn btn-sm btn-warning add-to-cart" data-id="bowl-protein" data-name="Protein Bowl" data-price="7.49" data-img="https://images.unsplash.com/photo-1546069901-eacef0df6022?q=80&w=2070&auto=format&fit=crop">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card menu-card h-100 reveal">
+            <img class="card-img-top" src="https://images.unsplash.com/photo-1540420773420-3366772f4999?q=80&w=1974&auto=format&fit=crop" alt="Caesar Salad">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Caesar Salad</h5>
+              <p class="card-text text-muted">Romaine, parmesan, croutons</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="h5 mb-0 text-success">$5.99</span>
+                <button class="btn btn-sm btn-warning add-to-cart" data-id="salad-caesar" data-name="Caesar Salad" data-price="5.99" data-img="https://images.unsplash.com/photo-1540420773420-3366772f4999?q=80&w=1974&auto=format&fit=crop">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card menu-card h-100 reveal">
+            <img class="card-img-top" src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1974&auto=format&fit=crop" alt="Pasta Salad">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Pasta Salad</h5>
+              <p class="card-text text-muted">Fusilli, olives, cherry tomatoes</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="h5 mb-0 text-success">$6.29</span>
+                <button class="btn btn-sm btn-warning add-to-cart" data-id="salad-pasta" data-name="Pasta Salad" data-price="6.29" data-img="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1974&auto=format&fit=crop">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="menu-category-title mt-4 mb-3">Desserts</h3>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card menu-card h-100 reveal">
+            <img class="card-img-top" src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=1970&auto=format&fit=crop" alt="Pancakes">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Pancakes</h5>
+              <p class="card-text text-muted">Fluffy stack with maple syrup</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="h5 mb-0 text-success">$4.99</span>
+                <button class="btn btn-sm btn-warning add-to-cart" data-id="dessert-pancakes" data-name="Pancakes" data-price="4.99" data-img="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=1970&auto=format&fit=crop">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card menu-card h-100 reveal">
+            <img class="card-img-top" src="https://images.unsplash.com/photo-1514511547117-f9cddf5d6d6d?q=80&w=2070&auto=format&fit=crop" alt="Chocolate Brownie">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Chocolate Brownie</h5>
+              <p class="card-text text-muted">Rich chocolate with walnuts</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="h5 mb-0 text-success">$3.49</span>
+                <button class="btn btn-sm btn-warning add-to-cart" data-id="dessert-brownie" data-name="Chocolate Brownie" data-price="3.49" data-img="https://images.unsplash.com/photo-1514511547117-f9cddf5d6d6d?q=80&w=2070&auto=format&fit=crop">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card menu-card h-100 reveal">
+            <img class="card-img-top" src="https://images.unsplash.com/photo-1514511547117-f9cddf5d6d6d?q=80&w=2070&auto=format&fit=crop" alt="Ice Cream">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Ice Cream</h5>
+              <p class="card-text text-muted">Vanilla, chocolate, strawberry</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="h5 mb-0 text-success">$2.99</span>
+                <button class="btn btn-sm btn-warning add-to-cart" data-id="dessert-icecream" data-name="Ice Cream" data-price="2.99" data-img="https://images.unsplash.com/photo-1514511547117-f9cddf5d6d6d?q=80&w=2070&auto=format&fit=crop">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0">&copy; <span id="year"></span> FoodieHub. All rights reserved.</p>
+      <div class="social">
+        <a href="#" class="text-white-50 mx-2"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-white-50 mx-2"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="text-white-50 mx-2"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.6.2/js/bootstrap.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
